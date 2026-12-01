@@ -10,7 +10,7 @@ Tugas akhir tengah semester: selesaikan **satu masalah bisnis RetailKu** dengan 
 | Ketentuan | Keterangan |
 |---|---|
 | Bentuk kerja | [individu] |
-| Batas pengumpulan | [Meet 9] |
+| Batas pengumpulan | Senin 7 Desember 2026 23.59 |
 | Presentasi | [Meet 9 & Meet 10] |
 | Cara mengumpulkan | [https://drive.google.com/drive/folders/1ste7ew2ZPqxz1a98OTedb2aAU_mJ9eQ1?usp=sharing] |
 
